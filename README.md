@@ -13,7 +13,7 @@ Utilizo este espaço para compartilhar meus projetos, registrar minha evolução
 ### 🤖 Linguagens e Tecnologias
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=python,html,css,javascript,git,github,vscode" />
 </p>
 
 ---

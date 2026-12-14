@@ -1,16 +1,37 @@
-## Hi there 👋
+# 👨🏻‍💻 João Pedro Stracci
 
-<!--
-**Stracci-Jp/Stracci-Jp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**`Estudante de Engenharia de Software`**
 
-Here are some ideas to get you started:
+Meu nome é João Pedro Stracci e sou estudante de Engenharia de Software na Universidade São Francisco (USF).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente, estou desenvolvendo minhas habilidades em programação, com foco em Python, lógica de programação e banco de dados. Tenho interesse em desenvolvimento de software e busco aprimorar meus conhecimentos por meio de estudos e projetos práticos.
+
+Utilizo este espaço para compartilhar meus projetos, registrar minha evolução como desenvolvedor e colocar em prática os conhecimentos adquiridos durante minha formação.
+
+---
+
+### 🤖 Linguagens e Tecnologias
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
+</p>
+
+---
+
+### 📊 Estatísticas
+
+<p>
+  <img
+    align="left"
+    alt="GitHub Stats"
+    height="180"
+    src="https://github-readme-stats.vercel.app/api?username=Stracci-jp&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
+  />
+
+  <img
+    align="left"
+    alt="Linguagens mais utilizadas"
+    height="180"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Stracci-jp&theme=tokyonight&layout=compact&custom_title=Linguagens&langs_count=6"
+  />
+</p>
